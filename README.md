@@ -38,7 +38,7 @@ Check out the demo on Twitter: [https://x.com/Amang9446/status/19646244489188846
 1. Clone the repository
 
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/Amang9446/Animate-Words.git
    cd animate-words
    ```
 
@@ -91,24 +91,5 @@ You can easily customize the app by:
 - Adjusting animation timing in `AnimatedQuote.tsx`
 - Modifying the visual styling in the StyleSheet
 - Changing the animation effects (scale, rotation, etc.)
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to:
-
-- Add new quotes
-- Improve animations
-- Enhance the UI/UX
-- Fix bugs or add features
-
-## 📞 Contact
-
-Follow the development journey on Twitter: [@Amang9446](https://x.com/Amang9446)
-
----
 
 Built with ❤️ using React Native and Expo
